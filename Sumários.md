@@ -35,3 +35,28 @@ Leitura:
 - [Ecma-335 - Ecma International](https://www.ecma-international.org/publications/files/ECMA-ST/ECMA-335.pdf)
 - Essential .NET: Cap. 4
 - CLR via C#: Caps. 1 e 2
+
+Semana 1 - Aula 2 e 3 - 21/Fev/2019
+====================================
+
+
+- _Assembly_ como unidade de distribuição; constituição dum _assembly_ e seu processamento 
+- Metadata; namespace `System.Reflection`
+- Constituição das tabelas de metadata; três tipos de tabelas: _definition_, _reference_, e _manifest tables_
+- Exemplo: classes `Point` e `TestPoint`; ferramentas de compilação; visualização da metadata usando a ferramenta `ildasm`
+- Assemblies, manifestos e Módulos
+- Processamento de CIL (_Common Intermediate Language_)
+  - Arquitetura (concetual) baseada em stack
+  - Estado de execução
+    - argumentos (tabela Args) e variáveis locais (tabela Locs)
+    - stack de avaliação
+- Análise do CIL presente em assemblies e módulos usando a ferramenta ILDASM (exemplo: `Point.dll` e `TestPoint.dll`)
+
+**Exercícios**
+- Resolver Exercícios 1 e 2 (ver Wiki)
+
+
+Leitura:
+
+Essential .NET: Cap. 4 (metadata)
+CLR via C#: Caps. 1 e 2
