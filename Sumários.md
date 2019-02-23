@@ -17,16 +17,16 @@ Comandos básicos da ferramenta de controlo de versões git:
 > git push -u origin master # copiar local para remote  
 
 - Arquitetura da Common Language Infrastructure (CLI)
-  . Código _managed_ vs. código _unmanaged_
-  . Metadata
-  . Ambiente virtual de execução
-  . Representação intermédia
-  . Sistema de tipos comum
+  - Código _managed_ vs. código _unmanaged_
+  - Metadata
+  - Ambiente virtual de execução
+  - Representação intermédia
+  - Sistema de tipos comum
 - Requisitos das plataformas de desenvolvimento e execução modernas
-  . Portabilidade
-  . Interoperabilidade entre linguagens
-  . Serviços (_Garbage collection_, Serialização, segurança)
-  . Funcionalidade (bibliotecas)
+  - Portabilidade
+  - Interoperabilidade entre linguagens
+  - Serviços (_Garbage collection_, Serialização, segurança)
+  - Funcionalidade (bibliotecas)
 - Evolução histórica e comparação com a plataforma Java
 
 
