@@ -39,7 +39,6 @@ Leitura:
 Semana 1 - Aula 2 e 3 - 21/Fev/2019
 ====================================
 
-
 - _Assembly_ como unidade de distribuição; constituição dum _assembly_ e seu processamento 
 - Metadata; namespace `System.Reflection`
 - Constituição das tabelas de metadata; três tipos de tabelas: _definition_, _reference_, e _manifest tables_
@@ -55,8 +54,20 @@ Semana 1 - Aula 2 e 3 - 21/Fev/2019
 **Exercícios**
 - Resolver Exercícios 1 e 2 (ver Wiki)
 
-
 Leitura:
 
+Essential .NET: Cap. 4 (metadata)
+CLR via C#: Caps. 1 e 2
+
+
+Semana 2 - Aula 4 - 25/Fev/2019
+====================================
+
+- Estudo de construções básicas da linguagem IL (programas `Branches.il`, `Loops.il`, `Methods.il`)
+- Interoperabilidade entre linguagens; exemplo envolvendo as linguagens C++/CLI, C# e VB.Net
+  - importância da representação intermédia, metadata, CTS (Common Type System) e dos compiladores .Net
+
+Leitura:
+    
 Essential .NET: Cap. 4 (metadata)
 CLR via C#: Caps. 1 e 2
