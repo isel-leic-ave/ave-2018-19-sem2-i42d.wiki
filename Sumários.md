@@ -95,6 +95,7 @@ Leitura:
 
 - Essential .NET: Cap. 4 (metadata), sec. 4.1 Programming with Type
 - CLR via C#: Caps. 1 e 2
+- [https://blogs.msdn.microsoft.com/ericlippert/2011/11/28/why-have-a-stack/](https://blogs.msdn.microsoft.com/ericlippert/2011/11/28/why-have-a-stack/)
 
 Semana 3 - Aula 7 - 4/Mar/2019
 ====================================
