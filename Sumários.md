@@ -102,3 +102,20 @@ Semana 3 - Aula 7 - 4/Mar/2019
 
 - Aula Prática - Laboratório LS 1
   - Exercícios #1 a #3 do T.P.C.
+
+Semana 3 - Aula 8 e 9 - 7/Mar/2019
+====================================
+
+- Continuação do estudo do _Common Type System_ (CTS)
+  - manipulação de tipos referência e tipos valor
+  - _Layout_ de um objecto, detalhe do cabeçalho e estrutura com informação do tipo (RTTI - _Runtime Type Information_) - ver slides 10 e 11 de `sessao_-_CTS1.pdf`
+- `Object::GetType` e `System.Type` 
+- Propriedades _parameter less_, automáticas (C# 3.0) e _indexers_ (_parameter full_); análise do CIL gerado
+- _Reflection Object Model_
+- `Type::GetMembers`, `MemberInfo` e `BindingFlags`
+- `PropertyInfo`, `FieldInfo`, `MethodInfo` e `ConstructorInfo`
+- **T.P.C.** - Resolver exercício 5 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
