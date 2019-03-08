@@ -17,3 +17,12 @@ Considere o código fonte em [Sum.cs](https://github.com/nleite-isel/ave-2018-19
     - `ilasm Sum.il /EXE /OUTPUT=Sum2.exe`
   - Execute a nova aplicação
   - Verifique a nova aplicação com o `peverify.exe` e analise o resultado
+
+# Exercício 05
+Escreva a classe `Student` com os seguintes membros:
+  - propriedades _get/set_ (o _setter_ é privado): `string Name`, `int Number`
+  - Construtores: `Student()`, `Student(int nr, string name)`
+
+Realize um programa de teste que cria objetos `Student` e imprime a sua informação na consola. Realize um programa que faz introspeção (usando o _namespace_ `System.Reflection`) à classe `Student`; deve obter o representante do tipo (`typeof(Student`)) e de seguida apresentar na consola todos os membros públicos (propriedades e construtores) definidos no tipo `Student`.
+
+
