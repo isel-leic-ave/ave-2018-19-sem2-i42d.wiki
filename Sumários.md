@@ -119,3 +119,22 @@ Semana 3 - Aula 8 e 9 - 7/Mar/2019
 Leitura:
 
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+
+Semana 4 - Aula 10 - 11/Mar/2019
+====================================
+
+- Continuação do estudo do _Common Type System_ (CTS)
+  - `Type::GetMembers`, `MemberInfo` e `BindingFlags`
+  - `PropertyInfo`, `FieldInfo`, `MethodInfo` e `ConstructorInfo`
+  - Definição informal de evento e _delegate_; tipo `EventInfo`
+  - `Object::GetType`, `typeof`, `System.Type` e `RuntimeTypeHandle`
+  - Métodos `IsSubclassOf` e `IsAssignableFrom`
+  - Classe `Activator`
+  - Exercícios
+  - **T.P.C.** - Resolver exercício 6 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods
+- CLR Via C#, Ch. 23 - _Assembly Loading_
+
