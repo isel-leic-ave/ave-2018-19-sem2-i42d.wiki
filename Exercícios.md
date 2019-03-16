@@ -29,4 +29,5 @@ Realize um programa de teste que cria objetos `Student` e imprime a sua informa�
 O método `GetAssembly(Type t)` de `Assembly` ([Assembly.GetAssembly(Type t)](https://msdn.microsoft.com/en-us/library/system.reflection.assembly.getassembly(v=vs.110).aspx)) retorna um representante do componente (`Assembly`) onde foi definido o tipo `t`. Usando este método e ainda o `GetTypes()` implemente a função utilitária `List<Type> GetDerivedTypesOf(Type t)` que retorna uma lista com todos os tipos que estendam direta ou indiretamente de `t`.
 
 # Exercício 07
-...
+Considere a classe `Student` presente em [Exercicio7.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i42d/blob/master/Exercicios/Exercicios/Exercicio7.cs). Implemente a classe `ValidatorAttribute` (presente em [ValidatorAttribute.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i42d/blob/master/Exercicios/Exercicios/ValidatorAttribute.cs)) que corresponde ao atributo aplicado à propriedade `Nr`. Além de escrever esta classe, complete também a classe `NumberValidator` de acordo com a sugestão de implementação presente nos comentários da classe.
+
