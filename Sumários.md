@@ -138,3 +138,25 @@ Leitura:
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods
 - CLR Via C#, Ch. 23 - _Assembly Loading_
 
+Semana 4 - Aula 11 e 12 - 14/Mar/2019
+====================================
+
+- Carregamento dinâmico de _assemblies_
+  - Métodos `Assembly::LoadFrom` e `Assembly::Load`; _probing_; _Global Assembly Cache_; método `GetTypes`
+- API de Reflexão
+  - _Custom Attributes_; 
+  - Papel dos _custom attributes_ como forma de expressão de intenções
+  - Definição de novos atributos:
+    - Parâmetros de atributos com e sem nome
+    - Persistência dos _custom attributes_ na metadata
+  - `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
+  - Comparação entre _custom attibutes_ e anotações Java
+  - Inspeção de _custom attributes_ em tempo de execução
+  - `IsDefined()`, `GetCustomAttribute()` e `GetCustomAttributes()`
+- **T.P.C.** - Resolver exercício 7 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+- CLR Via C#, Ch. 23 - _Assembly Loading_
+- [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
