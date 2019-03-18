@@ -160,3 +160,22 @@ Leitura:
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
 - CLR Via C#, Ch. 23 - _Assembly Loading_
 - [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
+
+Semana 5 - Aula 13 - 17/Mar/2019
+====================================
+
+- Correção do T.P.C. - Exercício sobre _custom attributes_
+- Continuação do estudo do _Common Type System_ (CTS)
+  - Coerção de tipos dinâmica, _down-casting_ e _side-casting_
+  - Operadores `is` e `as`
+  - Operadores `isinst` e `castclass`
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type
+
+Semana 5 - Aula 14 e 15 - 21/Mar/2019
+====================================
+
+- Aula Prática - Apoio ao Primeiro Trabalho
+
