@@ -161,7 +161,7 @@ Leitura:
 - CLR Via C#, Ch. 23 - _Assembly Loading_
 - [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
 
-Semana 5 - Aula 13 - 17/Mar/2019
+Semana 5 - Aula 13 - 18/Mar/2019
 ====================================
 
 - Correção do T.P.C. - Exercício sobre _custom attributes_
