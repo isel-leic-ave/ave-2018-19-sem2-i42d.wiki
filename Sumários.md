@@ -179,3 +179,16 @@ Semana 5 - Aula 14 e 15 - 21/Mar/2019
 
 - Aula Prática - Apoio ao Primeiro Trabalho
 
+Semana 6 - Aula 16 - 25/Mar/2019
+====================================
+
+- Aula Prática - Apoio ao Primeiro Trabalho
+
+Semana 6 - Aula 17 e 18 - 28/Mar/2019
+====================================
+
+- Aula Prática - Apoio ao Primeiro Trabalho
+
+
+
+
