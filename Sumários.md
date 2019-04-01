@@ -189,6 +189,17 @@ Semana 6 - Aula 17 e 18 - 28/Mar/2019
 
 - Aula Prática - Apoio ao Primeiro Trabalho
 
+Semana 7 - Aula 19 - 1/Abr/2019
+====================================
+- Conclusão da aula anterior: Operadores `isinst` e `castclass`
+- Geração de código intermédio (em tempo de execução ou não); motivação; Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
+  - Exercício: Gerar em IL uma classe contendo o método `Main` que imprime `"Hello World!"`
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type
+- MSDN (`System.Reflection.Emit`)
+
 
 
 
