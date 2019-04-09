@@ -215,4 +215,19 @@ Leitura:
 - MSDN (`System.Reflection.Emit`)
 - Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
 
+Semana 8 - Aula 22 - 8/Abr/2019
+====================================
+
+- Aula Prática - Apoio ao Segundo Trabalho
+
+Semana 8 - Aula 23 e 24 - 11/Abr/2019
+====================================
+
+- Aula Prática - Apoio ao Segundo Trabalho
+
+Semana 9 - Aula 25 - 15/Abr/2019
+====================================
+
+- Aula Prática - Apoio ao Segundo Trabalho
+
 
