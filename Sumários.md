@@ -271,3 +271,23 @@ Leitura:
   - [https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly](https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly)
   - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
   - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
+
+
+Semana 12 - Aula 29 - 6/Mai/2019
+====================================
+
+- Cuidados a ter na redefinição do método `GetHashCode`
+- Implementação de igualdade em valores
+  - Método `Equals` em `System.ValueType`
+- Compilação JIT, tabela de métodos e _stubs_
+  - Tabela de métodos e `CORINFO_CLASS_STRUCT`
+  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
+  - Evidenciar o `this` como o 1.º argumento passado a um método de instância
+  - Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico);  
+   
+Leitura:
+
+- Essential .NET: Secs. 5.3 Equivalence vs Identity
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
+
+
