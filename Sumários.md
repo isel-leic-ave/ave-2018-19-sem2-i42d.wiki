@@ -291,3 +291,20 @@ Leitura:
 - Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
 
 
+Semana 12 - Aula 30 e 31 - 9/Mai/2019
+====================================
+
+- Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico); exemplos
+- Demonstração da chamada a um método da base virtual com a instrução `callvirt`, resultando num ciclo infinito
+- Demonstração da verificação feita por `callvirt`
+- Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
+- Atributos de métodos: `virtual`, `new` e `override`
+- Exemplos do resultado do _layout_ da tabela de métodos com a utilização dos atributos anteriores
+- Estudo de casos de _redefinição_ (`override`) ou "_esconder_" (`new`) de métodos => efeitos no _layout_ da tabela de métodos e resultado na chamada a esses métodos.
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
+
+
