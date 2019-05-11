@@ -67,3 +67,34 @@ a) __ A execução de `((IBean) s).Set(11); Console.WriteLine(s.x);` tem o _outp
 b) __ A execução de `((S) i).Set(11); Console.WriteLine(i.Get());`  tem o _output_ 11.  
 c) __ A execução de `s.x = 11; Console.WriteLine(i.Get());` tem o _output_ 11.  
 d) __ A execução de `s.Set(11); Console.WriteLine(i.Get());` tem o _output_ 11.
+
+# Exercício 10
+
+Com as classes do espaço de nomes `Reflection.Emit`...  
+(a) ____ é possível acrescentar métodos a classes já existentes.  
+(b) ____ é possível acrescentar novos tipos num assembly existente.  
+(c) ____ é possível gerar mais do que uma definição de um tipo no presente _assembly_ dinâmico.  
+(d) ____ é possível usar um tipo gerado num _assembly_ dinâmico mesmo que não se guarde a referência para a instância de `Type` na altura da geração.  
+
+# Exercício 11
+
+> class​ ​ R ​ { ​ public​ ​ int​ i; }  
+> struct​ ​ V ​ { ​ public​ ​ int​ i; }  
+> ... ​ public​ ​ static​ ​ void​ Main() {  
+> &nbsp;&nbsp;R ​ r = ​new​ ​R();  
+> &nbsp;&nbsp;R ​ r2 = ​new​ R();  
+> &nbsp;&nbsp;V ​ v = ​new​ V();  
+> &nbsp;&nbsp;V ​ v2 =​ new​ ​ V ​ ();  
+> &nbsp;&nbsp;Console​.WriteLine(v.Equals(v));  
+> &nbsp;&nbsp;Console​.WriteLine(v.Equals(v2));  
+> &nbsp;&nbsp;Console​.WriteLine(object.ReferenceEquals(v, v));  
+> &nbsp;&nbsp;Console​.WriteLine(r.Equals(r));  
+> &nbsp;&nbsp;Console​.WriteLine(r.Equals(r2));  
+> }  
+
+Relativamente ao código acima...  
+a) ___ ... são realizadas duas operações de​ _box_ ​e o resultado é: `true`, `true`​, `true`, `true`, `false`.  
+b) ___ ... são realizadas cinco operações de​ _box_ resultantes das chamadas a​ `WriteLine(object)​`.  
+c) ___ ... são realizadas quatro operações de _box_ e o resultado é: ​`true`, `true`​, `false`,​ `true`, `false`.  
+d) ___ ... é possível eliminar algumas operações de​ _box_ ocorridas em ​`Main`​ sem alterar o código de​ `Main`​ e sem alterar a categoria de​ `R`​ e​ `V`, mas fazendo outras alterações ao código apresentado.  
+
