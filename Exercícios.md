@@ -109,6 +109,7 @@ d) ___ ... é possível eliminar algumas operações de​ _box_ ocorridas em �
 > &nbsp;&nbsp;&nbsp;&nbsp;a.Foo();  
 > &nbsp;&nbsp;}  
 > }  
+
 Para a instrução `a.Foo()` o compilador de C# gera: `ldloc.0 callvirt instance void A::Foo()`  
 Alterando a definição de `Foo` para:  
 a) ___ `public void Foo(){}` o compilador gera: `ldloc.0  
