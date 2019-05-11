@@ -302,6 +302,9 @@ Semana 12 - Aula 30 e 31 - 9/Mai/2019
 - Exemplos do resultado do _layout_ da tabela de métodos com a utilização dos atributos anteriores
 - Estudo de casos de _redefinição_ (`override`) ou "_esconder_" (`new`) de métodos => efeitos no _layout_ da tabela de métodos e resultado na chamada a esses métodos.
 
+**Exercícios**
+- Resolver Exercícios 10 e 11 (ver Wiki)
+
 Leitura:
 
 - Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
