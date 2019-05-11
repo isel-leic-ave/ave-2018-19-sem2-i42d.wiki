@@ -98,3 +98,23 @@ b) ___ ... são realizadas cinco operações de​ _box_ resultantes das chamada
 c) ___ ... são realizadas quatro operações de _box_ e o resultado é: ​`true`, `true`​, `false`,​ `true`, `false`.  
 d) ___ ... é possível eliminar algumas operações de​ _box_ ocorridas em ​`Main`​ sem alterar o código de​ `Main`​ e sem alterar a categoria de​ `R`​ e​ `V`, mas fazendo outras alterações ao código apresentado.  
 
+# Exercício 12
+
+> class A {  
+> &nbsp;&nbsp;public virtual void Foo() { }  
+> }  
+> class App {  
+> &nbsp;&nbsp;void Main() {  
+> &nbsp;&nbsp;&nbsp;&nbsp;A a = new A();  
+> &nbsp;&nbsp;&nbsp;&nbsp;a.Foo();  
+> &nbsp;&nbsp;}  
+> }  
+Para a instrução `a.Foo()` o compilador de C# gera: `ldloc.0 callvirt instance void A::Foo()`  
+Alterando a definição de `Foo` para:  
+a) ___ `public void Foo(){}` o compilador gera: `ldloc.0  
+call instance void A::Foo()`  
+b) ___ `public void Foo(){}` o compilador gera: `call instance void A::Foo()`  
+c) ___ `public static void Foo(){}` e `a.Foo();` alterada para `A.Foo();` o compilador gera: `ldloc.0  
+call void A::Foo()`  
+d) ___ `public static void Foo(){}` e `a.Foo();` alterada para `A.Foo();` o compilador gera: `call void A::Foo()`
+
