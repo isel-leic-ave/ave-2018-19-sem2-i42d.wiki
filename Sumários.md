@@ -310,4 +310,32 @@ Leitura:
 - Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
 - Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
 
+Semana 13 - Aula 32 - 13/Mai/2019
+====================================
+
+- Estudo de casos de _redefinição_ (`override`) ou "_esconder_" (`new`) de métodos => efeitos no _layout_ da tabela de métodos e resultado na chamada a esses métodos.
+  - análise de um exemplo em C#
+- Interfaces
+- _Explicit Interface Method Implementation_ (EIMI)
+  - Exemplos
+- Introdução ao _delegates_
+  - _Delegates_ em C#
+- Associação de métodos a delegates
+  - Métodos estáticos e de instância
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+
+Semana 13 - Aula 33 e 34 - 16/Mai/2019
+====================================
+
+- delegates
+- yield
+- 2ª Parte da Aula: Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
+
+
 
