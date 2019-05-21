@@ -360,3 +360,9 @@ Leitura:
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
 - [The reason why IEnumerator extends IDisposable](https://blogs.msdn.microsoft.com/kcwalina/2005/01/07/the-reason-why-ienumerator-extens-idisposable/)
+
+
+Semana 14 - Aula 36 e 37 - 23/Mai/2019
+====================================
+
+- Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
