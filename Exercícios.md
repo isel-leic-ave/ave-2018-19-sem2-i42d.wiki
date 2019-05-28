@@ -119,3 +119,42 @@ c) ___ `public static void Foo(){}` e `a.Foo();` alterada para `A.Foo();` o comp
 call void A::Foo()`  
 d) ___ `public static void Foo(){}` e `a.Foo();` alterada para `A.Foo();` o compilador gera: `call void A::Foo()`
 
+# Exercício 13
+
+Escreva em IL o código do construtor e do método `InvokeAll` da classe `B`.
+
+> delegate object Func(int p);  
+> abstract class A {  
+>&nbsp;&nbsp; 	protected Func Handlers { get; set; }  
+>&nbsp;&nbsp; 	protected int MaxNumHandlers { get; set; }  
+>&nbsp;&nbsp; 	protected A(int maxNumHandlers) {  
+>&nbsp;&nbsp;&nbsp;&nbsp; 		this.MaxNumHandlers = maxNumHandlers;  
+>&nbsp;&nbsp; 	}  
+> }   	
+> class B : A   
+> {  
+>&nbsp;&nbsp; 	public B() : base(10) { Handlers = Bundle; }  
+>&nbsp;&nbsp; 	private object Bundle(int p) { return p; }  
+>&nbsp;&nbsp; 	public object InvokeAll(object parameter) {  
+>&nbsp;&nbsp;&nbsp;&nbsp; 		return Handlers((int)parameter);  
+>&nbsp;&nbsp; 	}  
+> }  	
+
+
+# Exercício 14
+
+Acrescente à interface `IEnumerable<T>` suporte para a operação _lazy_ genérica `Chunk`, que recebe uma sequência de `T` e produz uma nova sequência de sequências de `T` (i.e. `IEnumerable<IEnumerable<T>>`) obtida separando a sequência fonte de acordo com o predicado passado a `Chunk` (e.g. `v => v % 2 == 0`). Ou seja, o último elemento de cada subsequência satisfaz o predicado, sendo que os anteriores elementos não. As sequências deverão ser _lazy_.
+
+> int[] numbers = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };  
+> IEnumerable<IEnumerable<int>> chunked = numbers.Chunk(v => v % 2 == 0);  
+> foreach (IEnumerable<int> s in chunked) {  
+> &nbsp;&nbsp;	Console.WriteLine(String.Join(",", s));  
+> }  
+> Output:  
+> 1,2  
+> 3,4  
+> 5,6  
+> 7,8  
+> 9,10  
+
+
