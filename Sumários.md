@@ -359,10 +359,39 @@ Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
-- [The reason why IEnumerator extends IDisposable](https://blogs.msdn.microsoft.com/kcwalina/2005/01/07/the-reason-why-ienumerator-extens-idisposable/)
-
 
 Semana 14 - Aula 36 e 37 - 23/Mai/2019
 ====================================
 
 - Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
+
+Semana 15 - Aula 38 - 27/Mai/2019
+====================================
+
+- Iteradores _eager_ e _lazy_ (conclusão); _keyword_ `yield`; aspetos de implementação de iteradores que usam construção `yield`
+- Exemplos usando iteradores
+- Classes `Delegate` e `MulticastDelegate`; método `object DynamicInvoke(params object[] args)`
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+
+Semana 15 - Aula 39 e 40 - 30/Mai/2019
+====================================
+
+- Continuação do estudo dos delegates
+  - _Delegates_ anónimos e _lambda functions_
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
+  - Co-variância e contra-variância de _delegates_
+- Introdução ao estudo dos Genéricos
+  - tipos e métodos genéricos
+  - constrangimentos usando cláusula `where`
+ 
+- **Segunda parte da aula:** Aula de laboratório para esclarecimento de dúvidas do 3.º Trabalho
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
