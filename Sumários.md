@@ -372,6 +372,9 @@ Semana 15 - Aula 38 - 27/Mai/2019
 - Exemplos usando iteradores
 - Classes `Delegate` e `MulticastDelegate`; método `object DynamicInvoke(params object[] args)`
 
+**Exercícios**
+- Resolver Exercício 13 e 14 (ver Wiki)
+
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
