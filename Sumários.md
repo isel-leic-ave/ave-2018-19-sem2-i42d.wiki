@@ -406,8 +406,7 @@ Semana 16 - Aula 41 - 3/Jun/2019
   - Tipos e métodos genéricos
   - _Delegates_ genéricos
   - Constrangimentos usando cláusula `where`
-  - Exercícios com genéricos: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios com _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
-
+  
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
@@ -419,6 +418,7 @@ Semana 16 - Aula 42 e 43 - 6/Jun/2019
 ====================================
 
 - Continuação do estudo dos Genéricos
+  - Exercícios com genéricos: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios com _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
   - Implementação de genéricos na CIL
   - Tipos anuláveis (_nullable value types_); exemplos
   - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
