@@ -394,3 +394,48 @@ Semana 15 - Aula 39 e 40 - 30/Mai/2019
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+
+Semana 16 - Aula 41 - 3/Jun/2019
+====================================
+
+- Introdução ao estudo dos Genéricos
+  - tipos e métodos genéricos
+  - constrangimentos usando cláusula `where`
+- Continuação do estudo dos Genéricos:
+  - _Open_ e _closed types_
+  - Tipos e métodos genéricos
+  - _Delegates_ genéricos
+  - Constrangimentos usando cláusula `where`
+  - Exercícios com genéricos: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios com _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/](http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/) 
+- [https://stackoverflow.com/questions/5968708/why-array-implements-ilist#](https://stackoverflow.com/questions/5968708/why-array-implements-ilist#) 
+- [https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c](https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c) 
+
+Semana 16 - Aula 42 e 43 - 6/Jun/2019
+====================================
+
+- Continuação do estudo dos Genéricos
+  - Implementação de genéricos na CIL
+  - Tipos anuláveis (_nullable value types_); exemplos
+  - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
+
+- Métodos de extensão. Tipos anónimos. Tipificação implícita de variáveis locais (_keyword_ `var`). Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão.
+
+- Introdução ao estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; Finalização de objetos; Finalização implícita (método `Finalize`)
+  - Aspetos de desempenho de `Finalize`; Finalização explícita (método `Dispose`); Padrão _disposable_; método `GC.SuppressFinalize`
+  - Interface `IDisposable`; libertação de recursos nativos (_unmanaged_), como _file handles_ e _BD handles_ usando `IDisposable.Dispose()`, e libertação de recursos _managed_, como memória dos objetos pelo _Garbage Collector_
+  - Primitiva `using`;
+
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 10 Properties
+- MSDN
+- [SelectMany example](https://msdn.microsoft.com/en-us/library/bb534336(v=vs.110).aspx)
+- Jeffrey Richter's "CLR via C# 4th edition", Secções 21.1 e 2 Managed Heap; Secção 21.3 Special Cleanup
+- [The reason why IEnumerator extends IDisposable](https://blogs.msdn.microsoft.com/kcwalina/2005/01/07/the-reason-why-ienumerator-extens-idisposable/)
