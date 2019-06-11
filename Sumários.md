@@ -423,6 +423,9 @@ Semana 16 - Aula 42 e 43 - 6/Jun/2019
   - Tipos anuláveis (_nullable value types_); exemplos
   - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
 
+- Criação e invocação de delegates em IL
+- T.P.C.: Resolução do Exercício #13
+
 - Métodos de extensão. Tipos anónimos. Tipificação implícita de variáveis locais (_keyword_ `var`). Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão.
 
 - Introdução ao estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; Finalização de objetos; Finalização implícita (método `Finalize`)
